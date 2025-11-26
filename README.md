@@ -173,9 +173,9 @@ This project is licensed under the MIT License.
 ## Contact
 
 **Data Science Portfolio Project**
-- LinkedIn: [your-linkedin-profile]
-- Email: your.email@example.com
-- GitHub: [your-github-username]
+- LinkedIn: 
+- Email: 
+- GitHub: 
 
 ---
 
